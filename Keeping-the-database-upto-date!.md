@@ -1,4 +1,4 @@
-So in this tutorial we will see how you can keep the package databases of your Nemesis system up to date. 
+So in this tutorial we will see how you can keep the package databases of your Nemesis system up to date so that you get the latest and the greatest packages. 
 Just like every other package manager nemesis-pkg also has an update function builtin..
 
 ### Command to be executed:
